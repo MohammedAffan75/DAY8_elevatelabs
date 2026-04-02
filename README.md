@@ -7,3 +7,5 @@
  Other regions (East, Central, South) show stronger sales in Technology.
 
 The highest sales recorded are from the West Region, reaching ~0.7M.
+
+still more data need to be analysed....
